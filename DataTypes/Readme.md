@@ -1,4 +1,3 @@
-
 # Java Data Types
 
 This project demonstrates the basic primitive data types in Java.
